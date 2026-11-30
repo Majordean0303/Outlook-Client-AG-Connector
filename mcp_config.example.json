@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "outlook-local": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "C:/Users/Yash Nalawde/OneDrive - M s Conventus Technologies Pvt. Ltd/Documents/GitHub/Outlook Client AG Connector",
+        "outlook-mcp"
+      ]
+    }
+  }
+}
